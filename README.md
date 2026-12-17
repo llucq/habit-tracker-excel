@@ -37,4 +37,4 @@ L-am făcut inițial ca sa imi organizez zilele mai bine și să țin undeva evi
 4. Bifează zilnic și notează starea de la 1 la 10. Restul se calculează singur.
 
 **tip** 
-***Ca să ștergi toate bifele**, selectează toate chenarele și apasă **Delete** o singură dată. Dacă apeși a doua oară, dispar și casetele de bifat. Dacă se întâmplă, apasă `Ctrl+Z`.
+**Ca să ștergi toate bifele**, selectează toate chenarele și apasă **Delete** o singură dată. Dacă apeși a doua oară, dispar și casetele de bifat. Dacă se întâmplă, apasă `Ctrl+Z`.
