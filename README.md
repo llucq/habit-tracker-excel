@@ -36,5 +36,5 @@ L-am făcut inițial ca sa imi organizez zilele mai bine și să țin undeva evi
 3. Seteaza obiectivul lunar pentru fiecare obicei in coloana de analiza.
 4. Bifează zilnic și notează starea de la 1 la 10. Restul se calculează singur.
 
-**tip** 
+**tip:** 
 **Ca să ștergi toate bifele**, selectează toate chenarele și apasă **Delete** o singură dată. Dacă apeși a doua oară, dispar și casetele de bifat. Dacă se întâmplă, apasă `Ctrl+Z`.
