@@ -10,7 +10,7 @@ L-am făcut inițial ca sa imi organizez zilele mai bine și să țin undeva evi
 
 ![](dashboard.jpg)
 
-## Foaia unei luni
+## Foaia lunii septembrie
 
 ![](septembrie.jpg)
 
